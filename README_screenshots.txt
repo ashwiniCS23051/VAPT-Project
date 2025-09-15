@@ -1,0 +1,1 @@
+Add your Burp/Nmap/Metasploit screenshots here. (Replace this file with actual images: burpsuite_sql_injection.png, metasploit_exploit.png)

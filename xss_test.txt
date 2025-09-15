@@ -1,0 +1,6 @@
+Target: http://192.168.56.101/dvwa/vulnerabilities/xss_r/
+Test payload (reflected XSS):
+<script>alert('XSS')</script>
+
+Observed behavior: input is reflected without encoding. Browser executed the alert (lab environment).
+Recommendation: Proper output encoding, Content Security Policy (CSP).

